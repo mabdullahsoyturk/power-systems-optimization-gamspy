@@ -1,0 +1,687 @@
+{
+  "models/benders_complex_capacity_expansion.py": {
+    "expected": {
+      "lower_bound": 9907.884586130156,
+      "monolithic_objective": 9907.884586130156,
+      "objective": 9907.884586130156
+    },
+    "kind": "executed",
+    "note": "Optimum of generate_monolithic_model on the scaled inputs. rtol is the convergence tolerance of the decomposition. Upstream's scaling! leaves Existing_Cap_MW unscaled and scales Line_Max_Flow_MW twice, so this is not the optimum of notebook 7; its upper bound also omits the storage and transmission costs.",
+    "rtol": 1.0e-5,
+    "source": "Notebooks/Benders_Decomposition/Benders-Complex-Capacity-Expansion.ipynb"
+  },
+  "models/benders_decomposition.py": {
+    "expected": {
+      "lower_bound": 4.0,
+      "monolithic_objective": 4.0,
+      "objective": 4.0,
+      "x": [
+        -0.0,
+        1.0
+      ]
+    },
+    "kind": "executed",
+    "note": "Optimum of the monolithic model of the notebook.",
+    "source": "Notebooks/Benders_Decomposition/Benders-Decomposition.ipynb"
+  },
+  "models/homework_01_transport.py": {
+    "expected": {
+      "base": {
+        "objective": 85500.0
+      },
+      "new_market": {
+        "objective": 90000.0
+      }
+    },
+    "kind": "executed",
+    "note": "The cells of the homework, solved, and again with the New Brunswick market of question (e).",
+    "source": "Homeworks/Homework-01.ipynb"
+  },
+  "models/homework_02_brownfield.py": {
+    "expected": {
+      "capacity": {
+        "CCGT": 1417.3111862078852,
+        "CT": 238.5552078805265,
+        "Coal": 0.0,
+        "Geo": 0.0,
+        "Old_CC": 1260.0,
+        "Old_CT": 925.0,
+        "Solar": 3357.6194310281,
+        "Wind": 385.04456371323397
+      },
+      "objective": 7.549411097267579e8
+    },
+    "kind": "derived",
+    "note": "JuMP and HiGHS.",
+    "source": "Homeworks/Homework-02.ipynb"
+  },
+  "models/homework_02_fuel_cost.py": {
+    "expected": {
+      "capacity": {
+        "CCGT": 1472.0,
+        "CT": 1036.0,
+        "Coal": 2110.0,
+        "Geo": 0.0
+      },
+      "max_nse": 195.0,
+      "objective": 1.454075847e9
+    },
+    "kind": "derived",
+    "note": "Objective from JuMP and HiGHS, capacities from screening curves (question 2B).",
+    "source": "Homeworks/Homework-02.ipynb"
+  },
+  "models/homework_02_renewables.py": {
+    "expected": {
+      "capacity": {
+        "CCGT": 2422.855352805202,
+        "CT": 1419.7834328744516,
+        "Coal": 0.0,
+        "Geo": 0.0,
+        "Solar": 3362.7680693765346,
+        "Wind": 349.95573041870074
+      },
+      "objective": 8.289989353148258e8
+    },
+    "kind": "derived",
+    "note": "JuMP and HiGHS.",
+    "source": "Homeworks/Homework-02.ipynb"
+  },
+  "models/homework_03_pumped_storage.py": {
+    "expected": {
+      "objective": 506572.086338774
+    },
+    "kind": "derived",
+    "note": "JuMP and HiGHS.",
+    "source": "Homeworks/Homework-03.ipynb"
+  },
+  "models/homework_03_startup_costs.py": {
+    "expected": {
+      "objective": 473879.3189450099,
+      "objective_without_startup_costs": 395637.8901123699
+    },
+    "kind": "executed",
+    "note": "unit_commitment_simple of notebook 5 with the homework data and a zero MIP gap.",
+    "source": "Homeworks/Homework-03.ipynb"
+  },
+  "models/homework_04_contingencies.py": {
+    "expected": {
+      "infeasible": 4,
+      "status": {
+        "1-2": "infeasible",
+        "1-5": "optimal",
+        "10-11": "optimal",
+        "12-13": "optimal",
+        "13-14": "optimal",
+        "2-3": "infeasible",
+        "2-4": "infeasible",
+        "2-5": "optimal",
+        "3-4": "infeasible",
+        "4-5": "optimal",
+        "4-7": "optimal",
+        "4-9": "optimal",
+        "5-6": "optimal",
+        "6-11": "optimal",
+        "6-12": "optimal",
+        "6-13": "optimal",
+        "7-8": "optimal",
+        "7-9": "optimal",
+        "9-10": "optimal",
+        "9-14": "optimal"
+      }
+    },
+    "kind": "executed",
+    "note": "dcopf_ieee of notebook 6 in the loop described in the homework.",
+    "source": "Homeworks/Homework-04.ipynb"
+  },
+  "models/homework_04_ieee14_variants.py": {
+    "expected": {
+      "A": {
+        "flows": {
+          "l1": 64.07794451218966,
+          "l10": 41.62892161493702,
+          "l11": 6.0309656620625045,
+          "l12": 7.504931602807298,
+          "l13": 16.893024350067225,
+          "l14": -0.0,
+          "l15": 29.27398564646163,
+          "l16": 6.4690343379374955,
+          "l17": 10.102044047125476,
+          "l18": -2.5309656620625045,
+          "l19": 1.4049316028072982,
+          "l2": 54.92205548781032,
+          "l20": 4.797955952874524,
+          "l3": 72.78458349213263,
+          "l4": 60.9487596903184,
+          "l5": 48.64460132973862,
+          "l6": -21.415416507867373,
+          "l7": -54.33773520261195,
+          "l8": 29.27398564646163,
+          "l9": 16.79709273860135
+        },
+        "generation": {
+          "g1": 118.99999999999997,
+          "g2": 140.0
+        },
+        "objective": 7069.999999999999,
+        "prices": {
+          "bus1": 30.0,
+          "bus10": 29.999999999999993,
+          "bus11": 29.999999999999993,
+          "bus12": 29.999999999999993,
+          "bus13": 29.999999999999993,
+          "bus14": 29.999999999999993,
+          "bus2": 30.0,
+          "bus3": 30.0,
+          "bus4": 29.999999999999993,
+          "bus5": 29.99999999999999,
+          "bus6": 29.999999999999993,
+          "bus7": 29.999999999999993,
+          "bus8": 29.999999999999993,
+          "bus9": 29.999999999999993
+        }
+      },
+      "B": {
+        "flows": {
+          "l1": 149.420299771209,
+          "l10": 42.091951238945285,
+          "l11": 6.309791258868555,
+          "l12": 7.545883644966537,
+          "l13": 17.036276335110166,
+          "l14": -0.0,
+          "l15": 28.979772377698655,
+          "l16": 6.190208741131445,
+          "l17": 9.917840019923297,
+          "l18": -2.8097912588685547,
+          "l19": 1.4458836449665375,
+          "l2": 71.41702338264072,
+          "l20": 4.982159980076704,
+          "l3": 70.0,
+          "l4": 55.1212227767695,
+          "l5": 40.76175384058978,
+          "l6": -24.200000000000003,
+          "l7": -62.486825984285204,
+          "l8": 28.979772377698655,
+          "l9": 16.62827638335606
+        },
+        "generation": {
+          "g1": 220.8373231538497,
+          "g2": 38.162676846150305
+        },
+        "objective": 7579.186615769248,
+        "prices": {
+          "bus1": 30.0,
+          "bus10": 54.65638072395537,
+          "bus11": 53.27805634566997,
+          "bus12": 52.12033896608254,
+          "bus13": 52.3310096790966,
+          "bus14": 53.98092852882609,
+          "bus2": 25.0,
+          "bus3": 127.28704626899315,
+          "bus4": 57.67927901599368,
+          "bus5": 48.84738887949974,
+          "bus6": 51.85071881851337,
+          "bus7": 56.09578259510723,
+          "bus8": 56.09578259510723,
+          "bus9": 55.26276594791079
+        }
+      },
+      "C": {
+        "status": "infeasible"
+      }
+    },
+    "kind": "executed",
+    "note": "dcopf_ieee of notebook 6 with the data changes of the homework.",
+    "source": "Homeworks/Homework-04.ipynb"
+  },
+  "models/homework_04_linear_losses.py": {
+    "expected": {
+      "generation": {
+        "g1": 132.98686076676515,
+        "g2": 140.0
+      },
+      "objective": 7489.605823002955,
+      "prices": {
+        "bus1": 30.0,
+        "bus10": 34.54403259999829,
+        "bus11": 34.41869202916859,
+        "bus12": 34.31341277886797,
+        "bus13": 34.33257052420157,
+        "bus14": 34.48260905918347,
+        "bus2": 31.035092096038593,
+        "bus3": 34.492299405118,
+        "bus4": 34.81892565380579,
+        "bus5": 34.015780785548834,
+        "bus6": 34.2888943536439,
+        "bus7": 34.67492736978241,
+        "bus8": 34.67492736978241,
+        "bus9": 34.59917540332577
+      },
+      "total_loss": 13.986860766765076
+    },
+    "kind": "derived",
+    "note": "JuMP and HiGHS.",
+    "source": "Homeworks/Homework-04.ipynb"
+  },
+  "models/homework_05_clean_electricity_standard.py": {
+    "expected": {
+      "objective": {
+        "0%": 1.419665112590906e10,
+        "100%": 2.329643107634001e10,
+        "20%": 1.419665112590906e10,
+        "40%": 1.4277470364972464e10,
+        "60%": 1.5617788160633886e10,
+        "80%": 1.83112452787117e10
+      }
+    },
+    "kind": "derived",
+    "note": "solve_cap_expansion of Lab2_code.jl with the constraint added in JuMP; 10 days of data instead of 8 weeks on both sides.",
+    "rtol": 1.0e-5,
+    "source": "Homeworks/Homework-05.ipynb"
+  },
+  "models/homework_05_time_sampling.py": {
+    "expected": {
+      "10_days": {
+        "objective": 1.4196651125909056e10
+      },
+      "10_days_co2": {
+        "objective": 1.9276805731018387e10
+      },
+      "4_weeks": {
+        "objective": 1.4474655826931824e10
+      },
+      "4_weeks_co2": {
+        "objective": 1.9709884602588345e10
+      },
+      "8_weeks": {
+        "objective": 1.4227888980391825e10
+      },
+      "8_weeks_co2": {
+        "objective": 1.9291498346232246e10
+      }
+    },
+    "kind": "executed",
+    "note": "solve_cap_expansion of Lab2_code.jl, for the tax with the cost term given in the homework.",
+    "rtol": 1.0e-5,
+    "source": "Homeworks/Homework-05.ipynb"
+  },
+  "models/homework_06_storage_arbitrage.py": {
+    "expected": {
+      "objective": 2.4711844618384693e7,
+      "policy_revenue": 3.854135726352144e6
+    },
+    "kind": "executed",
+    "note": "The forecast file prediction_scenarios.jld2 is not in the repository; the policy does not read it, zeros were used. The policy charges instead of discharging when little energy is left (sign error upstream). The ratio 15.6% agrees with the saved notebook output.",
+    "source": "Homeworks/HW6/Simulator_HW6.ipynb"
+  },
+  "models/lab1_policy_simulation.py": {
+    "expected": {
+      "deterministic": {
+        "predicted_cost": [
+          1.1858101477545612e6,
+          1.1305916383955474e6,
+          1.1557912903182285e6,
+          1.4149374304533894e6,
+          1.5925065921001108e6
+        ]
+      },
+      "reserves": {
+        "predicted_cost": [
+          1.210207415966781e6,
+          1.153564132443147e6,
+          1.1796571780593877e6,
+          1.4416498896167395e6,
+          1.6167839784879603e6
+        ]
+      },
+      "stochastic": {
+        "predicted_cost": [
+          1.1931852941183625e6,
+          1.1375778721853504e6,
+          1.1634177663376082e6,
+          1.4240786982995067e6,
+          1.6030008440039074e6
+        ]
+      }
+    },
+    "kind": "executed",
+    "note": "Zero MIP gap instead of 1%. The actual costs are not compared because they depend on which optimal commitment is returned; upstream found [1.1374396e6, 2.0341591e6, 1.74367865e7, 7.0539188e6, 7.9747662e6] for the stochastic policy.",
+    "source": "Notebooks/extra_labs/Lab1/Lab1.ipynb"
+  },
+  "models/lab1_stochastic_unit_commitment.py": {
+    "expected": {
+      "objective": 901235.258725901
+    },
+    "kind": "executed",
+    "note": "Zero MIP gap instead of 1%.",
+    "source": "Notebooks/extra_labs/Lab1/Lab1.ipynb"
+  },
+  "models/lab2_capacity_expansion.py": {
+    "expected": {
+      "objective": 1.419665112590906e10
+    },
+    "kind": "executed",
+    "source": "Notebooks/extra_labs/Lab2/Lab2_code.jl"
+  },
+  "models/lab2_capacity_expansion_uc.py": {
+    "expected": {
+      "integer": {
+        "objective": 5.273312931512555e9
+      },
+      "linear": {
+        "objective": 1.4205375474899944e10
+      }
+    },
+    "kind": "executed",
+    "note": "The integer model is run on the first representative day only, by both sides, with a relative MIP gap of 1e-5.",
+    "rtol": 2.0e-5,
+    "source": "Notebooks/extra_labs/Lab2/Lab2_code.jl"
+  },
+  "models/lab3_stochastic_capacity_expansion.py": {
+    "expected": {
+      "deterministic": {
+        "scenario1": {
+          "objective": 1.2589823073377554e10
+        },
+        "scenario3": {
+          "objective": 1.419665112590896e10
+        },
+        "scenario5": {
+          "objective": 1.582126244236952e10
+        }
+      },
+      "stochastic": {
+        "objective": 1.4334037373549074e10
+      },
+      "worst_case_weighted": {
+        "objective": 1.4945029614621618e10
+      }
+    },
+    "kind": "executed",
+    "note": "generate_stochastic_model for the example and for the single scenarios and weights asked for in the lab sheet. The function takes Var_Cost from the base inputs, so the gas price multipliers of the scenarios have no effect.",
+    "source": "Notebooks/extra_labs/Lab3/Lab3__stochastic.ipynb"
+  },
+  "models/notebook_01_constrained_optimization.py": {
+    "expected": {
+      "all_constraints": {
+        "objective": 1413.888888888889,
+        "x": 4.88888888888889,
+        "y": 3.888888888888888
+      },
+      "integer": {
+        "objective": 1325,
+        "x": 3,
+        "y": 5
+      },
+      "materials": {
+        "objective": 1650,
+        "x": 11,
+        "y": 0
+      },
+      "materials_capacity": {
+        "objective": 1534.090909090909,
+        "x": 8,
+        "y": 1.9090909090909092
+      }
+    },
+    "kind": "executed",
+    "note": "The notebook states the solutions of the stages and evaluates the revenue there. It rounds the second point to (8, 1.9), 1532.5; the exact vertex (77 - 56)/11 is recorded.",
+    "source": "Notebooks/01-Constrained-Optimization.ipynb"
+  },
+  "models/notebook_02_factory.py": {
+    "expected": {
+      "objective": 1413.888888888889,
+      "total_widgets": 8.777777777777777,
+      "x": 4.888888888888888,
+      "y": 3.888888888888889
+    },
+    "kind": "executed",
+    "source": "Notebooks/02-Anatomy-of-a-Model.ipynb"
+  },
+  "models/notebook_02_solar_battery.py": {
+    "expected": {
+      "objective": 7290.960978939723
+    },
+    "kind": "executed",
+    "source": "Notebooks/02-Anatomy-of-a-Model.ipynb"
+  },
+  "models/notebook_03_basic_capacity_expansion.py": {
+    "expected": {
+      "capacity": {
+        "CCGT": 3328.0,
+        "CT": 1290.0,
+        "Coal": 0.0,
+        "Geo": 0.0
+      },
+      "max_nse": 195.0,
+      "objective": 9.908739788000001e8
+    },
+    "kind": "executed",
+    "source": "Notebooks/03-Basic-Capacity-Expansion.ipynb"
+  },
+  "models/notebook_04_economic_dispatch_multi.py": {
+    "expected": {
+      "generation": {
+        "biomass": 513.5999999999998,
+        "hydroelectric_pumped_storage": 1008.0,
+        "natural_gas_fired_combined_cycle": 29749.610372000003,
+        "natural_gas_fired_combustion_turbine": 1224.8858999999993,
+        "onshore_wind_turbine": 2314.41536,
+        "small_hydroelectric": 76.43836800000004,
+        "solar_photovoltaic": 20546.05
+      },
+      "objective": 803393.3308494255
+    },
+    "kind": "executed",
+    "source": "Notebooks/04-Economic-Dispatch.ipynb"
+  },
+  "models/notebook_04_economic_dispatch_ramps.py": {
+    "expected": {
+      "objective": 804263.7443667374,
+      "objective_base": 1.374096101520373e6,
+      "steepest_ramp_up_marginal": -8.967199999999998
+    },
+    "kind": "executed",
+    "source": "Notebooks/04-Economic-Dispatch.ipynb"
+  },
+  "models/notebook_04_economic_dispatch_single.py": {
+    "expected": {
+      "generation": {
+        "biomass": 21.4,
+        "hydroelectric_pumped_storage": 42.0,
+        "natural_gas_fired_combined_cycle": 1928.5,
+        "natural_gas_fired_combustion_turbine": 136.75450799999993,
+        "onshore_wind_turbine": 65.41055999999999,
+        "small_hydroelectric": 3.184932,
+        "solar_photovoltaic": 284.75
+      },
+      "objective": 58477.77820477999
+    },
+    "kind": "executed",
+    "source": "Notebooks/04-Economic-Dispatch.ipynb"
+  },
+  "models/notebook_05_unit_commitment_ramps.py": {
+    "expected": {
+      "objective": 855916.208607766
+    },
+    "kind": "executed",
+    "note": "Run with a zero MIP gap instead of 1 or 2%.",
+    "source": "Notebooks/05-Unit-Commitment.ipynb"
+  },
+  "models/notebook_05_unit_commitment_reserves.py": {
+    "expected": {
+      "objective": 901640.2012020441
+    },
+    "kind": "executed",
+    "note": "Run with a zero MIP gap instead of 1 or 2%.",
+    "source": "Notebooks/05-Unit-Commitment.ipynb"
+  },
+  "models/notebook_05_unit_commitment_simple.py": {
+    "expected": {
+      "objective": 855839.2683559663
+    },
+    "kind": "executed",
+    "note": "Run with a zero MIP gap instead of 1 or 2%.",
+    "source": "Notebooks/05-Unit-Commitment.ipynb"
+  },
+  "models/notebook_06_dc_opf.py": {
+    "expected": {
+      "base": {
+        "flows": {
+          "l1": 400.0,
+          "l2": 200.0,
+          "l3": 200.0
+        },
+        "generation": {
+          "g1": 600.0,
+          "g2": 0.0
+        },
+        "objective": 30000.0,
+        "prices": {
+          "bus1": 50.0,
+          "bus2": 50.0,
+          "bus3": 50.0
+        }
+      },
+      "high_demand": {
+        "flows": {
+          "l1": 500.0,
+          "l2": 199.99999999999994,
+          "l3": 300.0
+        },
+        "generation": {
+          "g1": 700.0,
+          "g2": 100.00000000000006
+        },
+        "objective": 45000.00000000001,
+        "prices": {
+          "bus1": 50.0,
+          "bus2": 100.0,
+          "bus3": 150.0
+        }
+      }
+    },
+    "kind": "executed",
+    "source": "Notebooks/06-Optimal-Power-Flow.ipynb"
+  },
+  "models/notebook_06_ieee14.py": {
+    "expected": {
+      "flows": {
+        "l1": 181.40162669708457,
+        "l10": 42.26546768030467,
+        "l11": 6.414278796618069,
+        "l12": 7.561230076929912,
+        "l13": 17.089958806756673,
+        "l14": -0.0,
+        "l15": 28.869518439830642,
+        "l16": 6.085721203381931,
+        "l17": 9.848811116313414,
+        "l18": -2.9142787966180683,
+        "l19": 1.4612300769299125,
+        "l2": 77.59837330291535,
+        "l20": 5.051188883686586,
+        "l3": 68.95650085184545,
+        "l4": 52.93740253136891,
+        "l5": 37.80772331387019,
+        "l6": -25.24349914815456,
+        "l7": -65.54062893648108,
+        "l8": 28.869518439830642,
+        "l9": 16.565013879864715
+      },
+      "generation": {
+        "g1": 258.9999999999999,
+        "g2": 0.0
+      },
+      "objective": 5179.999999999998,
+      "prices": {
+        "bus1": 20.0,
+        "bus10": 19.999999999999996,
+        "bus11": 19.999999999999996,
+        "bus12": 19.999999999999996,
+        "bus13": 19.999999999999996,
+        "bus14": 19.999999999999996,
+        "bus2": 20.0,
+        "bus3": 20.0,
+        "bus4": 19.999999999999996,
+        "bus5": 19.999999999999993,
+        "bus6": 19.999999999999996,
+        "bus7": 19.999999999999996,
+        "bus8": 19.999999999999996,
+        "bus9": 19.999999999999996
+      }
+    },
+    "kind": "executed",
+    "source": "Notebooks/06-Optimal-Power-Flow.ipynb"
+  },
+  "models/notebook_06_transport.py": {
+    "expected": {
+      "flows": {
+        "l1": 500.0,
+        "l2": 100.0,
+        "l3": 100.0
+      },
+      "generation": {
+        "g1": 600.0,
+        "g2": 0.0
+      },
+      "objective": 30000.0
+    },
+    "kind": "executed",
+    "source": "Notebooks/06-Optimal-Power-Flow.ipynb"
+  },
+  "models/notebook_07_complex_capacity_expansion.py": {
+    "expected": {
+      "capacity_mw": {
+        "battery": 0.0,
+        "conventional_steam_coal": 14217.68,
+        "landbasedwind_ltrg1": 0.0,
+        "natural_gas_fired_combined_cycle": 40161.55,
+        "natural_gas_fired_combustion_turbine": 5912.44,
+        "natural_gas_steam_turbine": 0.0,
+        "naturalgas_ccavgcf": 5988.866069999998,
+        "naturalgas_ccccsavgcf": 0.0,
+        "naturalgas_ccs100": 0.0,
+        "naturalgas_ctavgcf": 0.0,
+        "nuclear": 5020.0,
+        "offshorewind_otrg3": 0.0,
+        "onshore_wind_turbine": 24925.4,
+        "solar_photovoltaic": 592.0,
+        "utilitypv_losangeles": 14635.855045093243
+      },
+      "objective": 1.419665112590896e10
+    },
+    "kind": "executed",
+    "rtol": 1.0e-5,
+    "source": "Notebooks/07-Complex-Capacity-Expansion.ipynb"
+  },
+  "models/tutorial_exercise_debugging.py": {
+    "expected": {
+      "objective": 1413.888888888889,
+      "x": 4.888888888888888,
+      "x_bounds": [
+        0,
+        8
+      ],
+      "y": 3.888888888888889
+    },
+    "kind": "derived",
+    "note": "Corrected script, solved with JuMP and HiGHS; the upstream script does not run on purpose.",
+    "source": "Tutorials/exercise_debugging.jl"
+  },
+  "models/tutorial_jump_infeasibilities.py": {
+    "expected": {
+      "conflict_equations": [
+        "test_constraint"
+      ],
+      "conflict_variables": [
+        "x(A)"
+      ],
+      "objective": 1413.888888888889,
+      "status": "infeasible",
+      "x": 4.888888888888888,
+      "y": 3.888888888888889
+    },
+    "kind": "executed",
+    "note": "The conflict (x >= 10 against x <= 8) is the one Gurobi reports in the saved output: 'IIS computed: 1 constraints and 1 bounds'.",
+    "source": "Tutorials/jump_infeasibilities.ipynb"
+  }
+}
